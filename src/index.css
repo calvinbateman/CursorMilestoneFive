@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: 53 153 110;
+    --color-primary-foreground: 255 255 255;
+    --radius: 0.75rem;
+    --shadow-soft: 0 2px 8px rgba(0, 0, 0, 0.06);
+    --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  body {
+    @apply bg-neutral-50 text-neutral-900 antialiased font-sans;
+  }
+  /* Focus visible for accessibility */
+  *:focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary-500;
+  }
+}
+
+@layer components {
+  .container-tight {
+    @apply max-w-xl mx-auto px-4 sm:px-6;
+  }
+  .container-default {
+    @apply max-w-4xl mx-auto px-4 sm:px-6;
+  }
+  .page-heading {
+    @apply text-2xl font-semibold text-neutral-900 tracking-tight;
+  }
+  .page-subheading {
+    @apply text-neutral-600 mt-1;
+  }
+}
